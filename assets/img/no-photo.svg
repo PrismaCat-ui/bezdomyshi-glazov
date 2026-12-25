@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Фотография не добавлена">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F6ECDD"/>
+      <stop offset="1" stop-color="#EEDFC8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.46" r="0.55">
+      <stop offset="0" stop-color="#FFF9F0" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#FFF9F0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="650" cy="110" r="150" fill="#F47A4B" opacity="0.10"/>
+  <circle cx="130" cy="520" r="170" fill="#1F6B54" opacity="0.09"/>
+  <circle cx="400" cy="290" r="215" fill="url(#glow)"/>
+  <g fill="none" stroke="#C9B394" stroke-width="5" stroke-linecap="round" opacity="0.55">
+    <circle cx="400" cy="295" r="168" stroke-dasharray="3 17"/>
+  </g>
+  <g transform="translate(400 292) scale(3.4)" opacity="0.9">
+    <ellipse cx="-34" cy="-14" rx="13" ry="17" transform="rotate(-22 -34 -14)" fill="#D9C3A6"/>
+    <ellipse cx="-14" cy="-36" rx="13" ry="17" transform="rotate(-8 -14 -36)" fill="#D9C3A6"/>
+    <ellipse cx="14" cy="-36" rx="13" ry="17" transform="rotate(8 14 -36)" fill="#D9C3A6"/>
+    <ellipse cx="34" cy="-14" rx="13" ry="17" transform="rotate(22 34 -14)" fill="#D9C3A6"/>
+    <path d="M0 42c-4.4 0-34-21.6-34-44.4 0-11.8 8.8-20.2 19.4-20.2 6.8 0 12 3.5 14.6 8.6 2.6-5.1 7.8-8.6 14.6-8.6C25.2-22.6 34-14.2 34-2.4 34 20.4 4.4 42 0 42z" fill="#D9C3A6"/>
+  </g>
+</svg>
